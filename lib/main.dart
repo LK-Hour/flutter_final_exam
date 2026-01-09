@@ -21,43 +21,42 @@ class MyApp extends StatelessWidget {
     );
   }
 
-  List<Restaurant> get allRestaurants {
-    List<Restaurant> result = [
-      Restaurant(
+  List<Restuarant> get allRestaurants {
+    List<Restuarant> result = [
+      Restuarant(
         name: 'Flutter Burger',
         address: 'Street 174, Phnom Penh',
         type: RestaurantType.khmer,
       ),
-      
-      Restaurant(
+
+      Restuarant(
         name: 'Les croissants de Ronan',
         address: 'Sisowath Quay, Phnom Penh',
         type: RestaurantType.french,
       ),
-      
-      Restaurant(
+
+      Restuarant(
         name: 'La Pizza Del Ronano (the best)',
         address: 'BKK1, Phnom Penh',
         type: RestaurantType.italian,
       ),
-      
-      Restaurant(
+
+      Restuarant(
         name: 'Final Tacos',
         address: 'Street Exam, Phnom Penh',
         type: RestaurantType.mexican,
       ),
-      Restaurant(
+      Restuarant(
         name: 'No money no Rice',
         address: 'BKK1, Phnom Penh',
         type: RestaurantType.streetfood,
       ),
 
-       Restaurant(
+      Restuarant(
         name: 'Ronano the Besto',
         address: 'CADT, Phnom Penh',
         type: RestaurantType.khmer,
       ),
-       
     ];
     return result;
   }

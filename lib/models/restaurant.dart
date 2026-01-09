@@ -1,9 +1,14 @@
 import 'restaurant_type.dart';
+import 'package:uuid/uuid.dart';
 
-class Restaurant {
+const uuid = Uuid();
+
+class Restuarant {
   final String name;
   final String address;
   final RestaurantType type;
- 
-  Restaurant({required this.name, required this.address, required this.type});
+  final String id;
+
+  Restuarant({required this.name, required this.address, required this.type})
+    : id = uuid.v4();
 }
